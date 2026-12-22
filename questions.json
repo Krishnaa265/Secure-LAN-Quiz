@@ -1,0 +1,7 @@
+[
+  {"text": "Which transport protocol provides reliable, ordered byte delivery?", "options": ["UDP", "TCP", "IP", "ARP"], "correct": "B", "seconds": 15},
+  {"text": "What does a normal UDP datagram lack by default?", "options": ["Source port", "Destination port", "Guaranteed delivery", "Payload"], "correct": "C", "seconds": 15},
+  {"text": "Which message starts a TCP three-way handshake?", "options": ["SYN", "ACK", "FIN", "RST"], "correct": "A", "seconds": 15},
+  {"text": "Which protocol resolves a hostname to an IP address?", "options": ["HTTP", "ARP", "DHCP", "DNS"], "correct": "D", "seconds": 15},
+  {"text": "Which address identifies this machine in IPv4 loopback traffic?", "options": ["255.255.255.255", "127.0.0.1", "0.0.0.0", "169.254.1.1"], "correct": "B", "seconds": 15}
+]
